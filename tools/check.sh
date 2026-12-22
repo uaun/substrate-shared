@@ -5,6 +5,8 @@
 #   llms.txt: no unfilled placeholder
 #   house/atlas-replies.jsonl: one JSON object per line, each id once, each kind one the atlas reads
 #   .gitattributes: binaries to LFS, text never, and no byte changed under Jetsam's inbox and log
+#   house/authors.py: no commit carries an address the family has banned (AP-all-0008), and its tests; where the
+#     atlas cannot be read it says UNREACHABLE and checks nothing, which is not a clean reading
 #   jetsam/: its own check
 set -u
 cd "$(dirname "$0")/.."
@@ -71,6 +73,12 @@ for b in bad:
 print(f"root: {len(seen)} branch(es) logged, {len(ids)} replies, {'RED' if bad else 'green'}")
 sys.exit(1 if bad else 0)
 PY
+python3 -I -B house/authors.py || rc=1
+if python3 -c "import pytest" 2>/dev/null; then
+  python3 -m pytest -q -p no:cacheprovider house/tests || rc=1
+else
+  echo "NOT RUN: pytest is not installed"; rc=1
+fi
 bash jetsam/tools/check.sh || rc=1
 if [ $rc -eq 0 ]; then echo "check: GREEN"; else echo "check: RED"; fi
 exit $rc
