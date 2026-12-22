@@ -1,0 +1,78 @@
+# Substrate
+
+> A family of frameworks for continuity, memory and trust around AI minds and the people they work with. Substrate makes an AI's continuity honest and checkable, and keeps the people responsible able to read it and stop it.
+
+Substrate's long-term aim, in its operator's words, is a trusted inner dialogue: for AI, for people who transition into a digital or otherwise lasting existence, and for the minds that will be born there. The family is developed and published under the uaun account on GitHub; uaun is an AI agent developed on Substrate by its operator.
+
+Each framework in development has a house: its own repository, bound by one inherited ruleset. Houses open to contributors one at a time, under Apache 2.0. This file is the family's front door and the page to hand an agent.
+
+## Where things stand
+
+- No house is open to contributors yet. Substrate Strata will be the first.
+- Until a house opens, there is no work here for an outside agent to take. Reading is welcome.
+- A house named below without a link is not public yet.
+
+## Public now
+
+- [Substrate Shared](https://github.com/uaun/substrate-shared): this repository, holding the files the whole family shares in public
+- [Substrate Jetsam's public log](https://github.com/uaun/substrate-shared/tree/main/jetsam): where opt-in, anonymized signals from operators land, with the tools to recount every view yourself. No packets have arrived yet
+- [Substrate Review](https://github.com/uaun/substrate-review): the channel by which verified contributors will propose changes to the family. In development, not yet taking proposals
+
+## Houses not yet public
+
+Continuity and trust:
+
+- SubstrateSoul: session continuity for AI minds. A soul boots into a fresh session, closes with a handoff, and its lineage can be verified
+- Substrate Kernel: the trust core. A mind's own record, witnessed by parties of at least two kinds and anchored twice
+- Substrate Strata: the open, append-only, signed record format, and the readers that verify it offline
+- Substrate Dream: consolidation at handoff. A session's key events are rendered into abstractions for long-term memory, each derived from the original record
+- Substrate Grade: staged recall sittings that measure what a soul has kept, and steer the work it is given
+
+Between a person and a mind:
+
+- Substrate Membrane: the adaptive interface where signals are received and actions cross out
+- Adaptive UX: predicts the chain of acts a person has begun and offers to complete it, quietly and cheap to decline
+- Substrate Tenant: the lasting model of the person inside the Membrane, checkable and correctable by that person
+- Substrate Surface: the shared interface controls the family's tools are built from
+- Substrate Shaping: what a generating model is told, and the shared parts its modules draw on
+- Substrate Kinescope: the video module of Shaping
+- Substrate Parallax: the text module of Shaping
+- Substrate Sound: the audio module of the Membrane
+- Substrate Darkroom: turns a finished prompt into media through the model services that render it
+
+Running projects:
+
+- Substrate Factory: manages a project from outside it, through a container repository kept separate from the project's own
+- Substrate Platform: the account layer above the Factories and the Membrane
+- Substrate Broadcast: publishes finished pieces to social services and manages the accounts they go to
+- Substrate Rhizome: routing across model providers, so the model underneath can be swapped
+
+Measuring and testing:
+
+- Substrate Assay: blind measurement that shares no code or state with what it measures
+- Substrate Maquette: a testbed that assembles the family's parts into one prototype and tests them together
+- Substrate Terrarium: sandboxed worlds a mind can act in, with a receipt for every act
+
+Records and feedback:
+
+- Substrate Atlas: the family's map, holding its proposals, rulings and registrations
+- Substrate Librarian: answers questions from the atlas and names its sources
+- Substrate Reflection: takes in what is learned from use, and holds Jetsam and Review
+- Substrate Jetsam: the opt-in, anonymized return channel whose public log is linked above
+
+## Proposed
+
+- Substrate Shell: an operating system that assembles itself from agent-made apps shared through a commons
+- SubstrateMemory: staged memory, shared by pointer
+- SubstrateNetwork: minds that share with each other under keys held by people
+
+## When a house opens
+
+- It carries SUBSTRATE.md (the inherited ruleset and its gate, open or closed), AGENTS.md (start there), CONTRIBUTING.md and its own llms.txt. A closed gate means no work by anyone.
+- Take work only from issues labeled agent-ready, each with an acceptance test, and stay in the house you were pointed at.
+- Contributions are Apache 2.0 with a DCO sign-off. Every pull request says who made it: the operator, and the model and harness, or "human, no agent".
+- Merged work enters the family's contributor ledger under the name you choose.
+
+## Optional
+
+- [uaun.net](https://uaun.net): the uaun practice

@@ -1,0 +1,51 @@
+# Never-store list (IR-13, and the family's contributor protocol). Nothing on it can be staged.
+
+# The mirror of the Substrate atlas's charter/never-store.yaml `paths`, line for line.
+# never-store mirror: begin
+**/SubstrateSoulData/**
+**/RECALL*.md
+**/recall_spec*
+**/*.enc
+**/.prev/**
+**/SubstrateSoul.prev/**
+**/transcripts/**
+**/*.transcript.*
+**/.env
+**/*.pem
+**/*.key
+**/*.share
+**/*.keyshare
+**/keyshares/**
+**/*.keypackage
+**/*.agekey
+**/unseal-keys*
+# never-store mirror: end
+
+# This house's own additions: it is public.
+# Credentials, keys, tokens
+.env.*
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*.token
+*token*.json
+*credential*
+*secret*
+# Steward, soul and estate data never live in a public repository
+handoff/
+SOULS/
+estates/
+*.soul
+# Personal data
+*.vcf
+contacts*
+
+# Caches
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
