@@ -3,6 +3,8 @@
 #   the creation log: one JSON object per line, each branch created once
 #   .gitignore: present, with the never-store mirror, and no tracked file on it
 #   llms.txt: no unfilled placeholder
+#   house/atlas-replies.jsonl: one JSON object per line, each id once, each kind one the atlas reads
+#   .gitattributes: binaries to LFS, text never, and no byte changed under Jetsam's inbox and log
 #   jetsam/: its own check
 set -u
 cd "$(dirname "$0")/.."
@@ -38,9 +40,35 @@ bad += [f"tracked but on the ignore list: {p}" for p in listed.stdout.splitlines
 for n, line in enumerate(open("llms.txt", encoding="utf-8"), 1):
     if re.search(r"<[^>]*>", line):
         bad.append(f"llms.txt:{n} holds an unfilled placeholder")
+KINDS = {"arrival", "blocked", "unreachable", "conflict", "question", "mismatch", "not-applicable", "reading"}
+ids = set()
+for n, line in enumerate(open("house/atlas-replies.jsonl", encoding="utf-8"), 1):
+    if not line.strip():
+        continue
+    try:
+        r = json.loads(line)
+    except json.JSONDecodeError as e:
+        bad.append(f"house/atlas-replies.jsonl:{n} is not JSON ({e})"); continue
+    if r.get("id") in ids or not r.get("id"):
+        bad.append(f"house/atlas-replies.jsonl:{n} repeats an id or has none ({r.get('id')})")
+    ids.add(r.get("id"))
+    if r.get("kind") not in KINDS:
+        bad.append(f"house/atlas-replies.jsonl:{n} is of no kind the atlas reads ({r.get('kind')})")
+    if r.get("kind") == "not-applicable" and not r.get("item"):
+        bad.append(f"house/atlas-replies.jsonl:{n} is not-applicable and names no item")
+def attrs(path):
+    out = subprocess.run(["git", "check-attr", "filter", "text", "--", path], capture_output=True, text=True).stdout
+    return tuple(l.rsplit(": ", 1)[1] for l in out.splitlines())
+WANT = [(p, ("lfs", "unset")) for p in ("x.png", "x.wav", "x.mp4", "x.pdf", "x.zip", "x.glb")]
+WANT += [(p, ("unspecified", "set")) for p in ("x.md", "x.json", "x.svg")]
+WANT += [(p, ("unspecified", "unset")) for p in ("jetsam/inbox/x.json", "jetsam/inbox/refused/x.json",
+                                                 "jetsam/log/soul/2026-11/x.json", "jetsam/inbox/x.png")]
+for p, w in WANT:
+    if attrs(p) != w:
+        bad.append(f".gitattributes: {p} reads filter and text as {attrs(p)}, not {w}")
 for b in bad:
     print("FAIL:", b)
-print(f"root: {len(seen)} branch(es) logged, {'RED' if bad else 'green'}")
+print(f"root: {len(seen)} branch(es) logged, {len(ids)} replies, {'RED' if bad else 'green'}")
 sys.exit(1 if bad else 0)
 PY
 bash jetsam/tools/check.sh || rc=1
