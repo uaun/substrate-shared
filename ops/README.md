@@ -6,4 +6,4 @@ Append-only logs for this repository. Add lines; never rewrite, reorder or delet
 
 `house/atlas-replies.jsonl`, beside this folder, holds the house's answers to the family atlas's requests, one per line, by the same rule.
 
-`tools/check.sh` is the repository's one check: these logs, the never-store list in `.gitignore`, the file rules in `.gitattributes`, `llms.txt`, and then `jetsam/tools/check.sh`.
+`tools/check.sh` is the repository's one check: these logs, the never-store list in `.gitignore`, the file rules in `.gitattributes`, `llms.txt`, the banned-address check (`house/authors.py`), and then `jetsam/tools/check.sh`.
