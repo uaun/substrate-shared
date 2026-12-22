@@ -2,3 +2,4 @@
 {"event": "created", "branch": "session/2026-12-22/01-inherited-ruleset", "by": "claude", "session": "https://claude.ai/chat/edfef0a8-2b09-3ad6-b82c-fd9d002d3d3f", "at": "2026-12-22T01:21:10Z", "base": "94b7f7b8fc978f82f0157ab16f42c59da02a33fb"}
 {"event": "created", "branch": "session/2026-12-22/02-file-handling-and-replies", "by": "claude", "session": "https://claude.ai/chat/edfef0a8-2b09-3ad6-b82c-fd9d002d3d3f", "at": "2026-12-22T01:39:24Z", "base": "22d9b89929eb8f42e522dc1913e9389ecc948705"}
 {"event": "created", "branch": "session/2026-12-22/03-author-check", "by": "claude", "session": "https://claude.ai/chat/edfef0a8-2b09-3ad6-b82c-fd9d002d3d3f", "at": "2026-12-22T01:48:09Z", "base": "fd42ebe9ec990c333d80445d8035e38801e0ea4d"}
+{"event": "created", "branch": "session/2026-12-22/04-readme", "by": "claude", "session": "https://claude.ai/chat/edfef0a8-2b09-3ad6-b82c-fd9d002d3d3f", "at": "2026-12-22T03:10:55Z", "base": "9e2d064187af40681e8d65968a854b816b6787c7"}
