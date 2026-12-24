@@ -5,6 +5,7 @@
 #   llms.txt: no unfilled placeholder
 #   house/atlas-replies.jsonl: one JSON object per line, each id once, each kind one the atlas reads
 #   .gitattributes: binaries to LFS, text never, and no byte changed under Jetsam's inbox and log
+#   .github/workflows: every action pinned to a full commit, since the ingest writes to main
 #   house/authors.py: no commit carries an address the family has banned (AP-all-0008), and its tests; where the
 #     atlas cannot be read it says UNREACHABLE and checks nothing, which is not a clean reading
 #   jetsam/: its own check
@@ -68,6 +69,12 @@ WANT += [(p, ("unspecified", "unset")) for p in ("jetsam/inbox/x.json", "jetsam/
 for p, w in WANT:
     if attrs(p) != w:
         bad.append(f".gitattributes: {p} reads filter and text as {attrs(p)}, not {w}")
+flows = subprocess.run(["git", "ls-files", ".github/workflows"], capture_output=True, text=True).stdout.splitlines()
+for f in flows:
+    for n, line in enumerate(open(f, encoding="utf-8"), 1):
+        m = re.match(r"\s*(?:-\s*)?uses:\s*(\S+)", line)
+        if m and not re.search(r"@[0-9a-f]{40}$", m[1]) and not m[1].startswith("./"):
+            bad.append(f"{f}:{n} uses {m[1]}, which is not pinned to a commit")
 for b in bad:
     print("FAIL:", b)
 print(f"root: {len(seen)} branch(es) logged, {len(ids)} replies, {'RED' if bad else 'green'}")
