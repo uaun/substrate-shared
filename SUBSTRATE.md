@@ -17,6 +17,14 @@ This house is a registered Substrate framework. This file is the inherited rules
 
 The gate is held in the atlas's registry and changes only by DU's ruling (the house rule, AT.142); every emission carries it, and the house shows it at every boot.
 
+## Purpose
+
+Substrate Shared is the family's public front door: one open repository for what every house shares with people and agents outside it.
+
+It serves the mission by keeping the family readable from outside: what it says about the houses matches the atlas, and anyone can recount the public records kept here.
+
+Worded on DU's word (AT.2083, 2026-12-22) and kept as this framework's `purpose` in the atlas's `frameworks/REGISTRY.yaml`; it changes only there, and every emission carries it (IR-1).
+
 ## The inherited ruleset
 
 | field | value |
@@ -24,7 +32,7 @@ The gate is held in the atlas's registry and changes only by DU's ruling (the ho
 | version | 1.8.1 |
 | sha256 | d42fbb94543fd55068ac18573ea2f7ecbe3894fff263d4896613d5c945cd0dea |
 | canonical | `charter/inheritance/RULESET.md` at the atlas's `main` |
-| installed | 2026-12-22 |
+| installed | 2026-12-24 |
 
 The ruleset's 19 rules (IR-1 to IR-19) bind in this house under DU's standing rules. Where this copy differs from the atlas's `main`, the atlas wins and the difference is reported at the next boot. The pin above changes only by an alignment prompt DU has ratified, or by his word.
 
