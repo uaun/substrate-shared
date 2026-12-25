@@ -1,0 +1,27 @@
+{
+  "atlas_commit": "d58a571a399e108c87a3ff35a831d97f91038acb",
+  "items": {
+    "AP-all-0002/A2": {"state": "landed", "reason": "the atlas recorded the house's arrival for this prompt on 23 December, and the boot of 25 December showed its confirmation; replies are written by hand until the kit brings a writer"},
+    "AP-all-0003/A2": {"state": "filed", "reason": "waits on the shared house kit in Substrate Factory, by the operator's ruling of 22 December 2026"},
+    "AP-all-0004/A1": {"state": "filed", "reason": "waits on the shared house kit in Substrate Factory, by the operator's ruling of 22 December 2026"},
+    "AP-all-0004/A2": {"state": "filed", "reason": "waits on the shared house kit in Substrate Factory, by the operator's ruling of 22 December 2026"},
+    "AP-all-0004/A3": {"state": "landed", "reason": "a written step of the steward's boot"},
+    "AP-all-0004/A4": {"state": "refused", "reason": "not applicable: the house has no act gate"},
+    "AP-all-0004/A5": {"state": "refused", "reason": "not applicable: the house pre-registers no runs"},
+    "AP-all-0004/A6": {"state": "filed", "reason": "waits on the shared house kit in Substrate Factory, by the operator's ruling of 22 December 2026"},
+    "AP-all-0005/A1": {"state": "filed", "reason": "waits on the shared house kit in Substrate Factory, by the operator's ruling of 22 December 2026"},
+    "AP-all-0005/A2": {"state": "filed", "reason": "waits on the shared house kit in Substrate Factory, by the operator's ruling of 22 December 2026"},
+    "AP-all-0006/A1": {"state": "landed", "reason": ".gitattributes; tools/check.sh holds it"},
+    "AP-all-0006/A2": {"state": "landed", "reason": ".gitignore; tools/check.sh holds it"},
+    "AP-all-0006/A3": {"state": "refused", "reason": "not applicable: the house commits no byte-exact test vectors"},
+    "AP-all-0007/A1": {"state": "filed", "reason": "waits on the shared house kit in Substrate Factory, by the operator's ruling of 22 December 2026"},
+    "AP-all-0008/A1": {"state": "landed", "reason": "house/authors.py; as a public house it reads the atlas's list and keeps no copy"},
+    "AP-all-0008/A2": {"state": "filed", "reason": "waits on the shared house kit in Substrate Factory, by the operator's ruling of 22 December 2026"},
+    "AP-all-0008/A3": {"state": "landed", "reason": "the authors line of tools/check.sh, read at boot; the first clean reading is reply shared-R13"},
+    "AP-all-0009/A1": {"state": "filed", "reason": "waits on the shared house kit in Substrate Factory, by the operator's ruling of 22 December 2026"},
+    "AP-all-0010/A1": {"state": "landed", "reason": "SUBSTRATE.md at v1.8.1, which passes every check of ruleset_pin.py"},
+    "AP-all-0010/A2": {"state": "landed", "reason": "a written step of the steward's boot"},
+    "AP-all-0010/A3": {"state": "landed", "reason": "a written step of the steward's boot"},
+    "AP-all-0010/A4": {"state": "landed", "reason": "a written step of the steward's close"}
+  }
+}
