@@ -1,10 +1,10 @@
 {
-  "atlas_commit": "d58a571a399e108c87a3ff35a831d97f91038acb",
+  "atlas_commit": "b7dad45cd525b6f53b26c43546fdce15510cd6d3",
   "items": {
     "AP-all-0002/A2": {"state": "landed", "reason": "the atlas recorded the house's arrival for this prompt on 23 December, and the boot of 25 December showed its confirmation; replies are written by hand until the kit brings a writer"},
     "AP-all-0003/A2": {"state": "filed", "reason": "waits on the shared house kit in Substrate Factory, by the operator's ruling of 22 December 2026"},
     "AP-all-0004/A1": {"state": "filed", "reason": "waits on the shared house kit in Substrate Factory, by the operator's ruling of 22 December 2026"},
-    "AP-all-0004/A2": {"state": "filed", "reason": "waits on the shared house kit in Substrate Factory, by the operator's ruling of 22 December 2026"},
+    "AP-all-0004/A2": {"state": "landed", "reason": "house/findings.jsonl names the commit that introduced each defect a check found, and house/findings.py tests each entry; by the operator's ruling of 26 December 2026 the house keeps no bisect tool and uses the atlas's tools/introduced.py; naming the close that wrote a wrong claim is a written step of the steward's boot"},
     "AP-all-0004/A3": {"state": "landed", "reason": "a written step of the steward's boot"},
     "AP-all-0004/A4": {"state": "refused", "reason": "not applicable: the house has no act gate"},
     "AP-all-0004/A5": {"state": "refused", "reason": "not applicable: the house pre-registers no runs"},
