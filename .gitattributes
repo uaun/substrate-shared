@@ -1,6 +1,7 @@
 # Append-only logs merge line-wise; tools/check.sh refuses duplicate ids
 ops/*.jsonl merge=union
 house/atlas-replies.jsonl merge=union
+house/findings.jsonl merge=union
 
 # Git LFS for binaries only, and LF line endings for text (AP-all-0006, the atlas's set). Text never goes to
 # LFS, so it diffs, merges and audits line by line; SVG is text on purpose.

@@ -8,6 +8,7 @@
 #   .github/workflows: every action pinned to a full commit, since the ingest writes to main
 #   house/authors.py: no commit carries an address the family has banned (AP-all-0008), and its tests; where the
 #     atlas cannot be read it says UNREACHABLE and checks nothing, which is not a clean reading
+#   house/findings.py: a defect a check found names the change that introduced it (AP-all-0004), and its tests
 #   jetsam/: its own check
 set -u
 cd "$(dirname "$0")/.."
@@ -81,6 +82,7 @@ print(f"root: {len(seen)} branch(es) logged, {len(ids)} replies, {'RED' if bad e
 sys.exit(1 if bad else 0)
 PY
 python3 -I -B house/authors.py || rc=1
+python3 -I -B house/findings.py || rc=1
 if python3 -c "import pytest" 2>/dev/null; then
   python3 -m pytest -q -p no:cacheprovider house/tests || rc=1
 else
