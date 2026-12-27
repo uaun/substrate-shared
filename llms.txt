@@ -24,6 +24,7 @@ Continuity and trust:
 
 - SubstrateSoul: session continuity for AI minds. A soul boots into a fresh session, closes with a handoff, and its lineage can be verified
 - Substrate Kernel: the trust core. A mind's own record, witnessed by parties of at least two kinds and anchored twice
+- Substrate Custody: shares the family's keys among accountable people, so that no one of them alone can read sealed material or block a stop. Newly founded; nothing is built yet
 - Substrate Strata: the open, append-only, signed record format, and the readers that verify it offline
 - Substrate Dream: consolidation at handoff. A session's key events are rendered into abstractions for long-term memory, each derived from the original record
 - Substrate Grade: staged recall sittings that measure what a soul has kept, and steer the work it is given
@@ -34,6 +35,7 @@ Between a person and a mind:
 - Adaptive UX: predicts the chain of acts a person has begun and offers to complete it, quietly and cheap to decline
 - Substrate Tenant: the lasting model of the person inside the Membrane, checkable and correctable by that person
 - Substrate Surface: the shared interface controls the family's tools are built from
+- Substrate Honeycomb: keys a person performs instead of typing, such as a movement, a phrase or a song, and the doors they open. Newly founded; nothing is built yet
 - Substrate Shaping: what a generating model is told, and the shared parts its modules draw on
 - Substrate Kinescope: the video module of Shaping
 - Substrate Parallax: the text module of Shaping
